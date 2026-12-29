@@ -30,6 +30,17 @@ RTL433 PRO does not include, install, replace or modify the `rtl_433` executable
 
 Refer to the user manual for configuration and usage instructions.
 
+## Documentation and Downloads
+
+### User Manual (Spanish)
+[Download RTL433 PRO v1.2 User Manual (PDF)](https://github.com/imqubit/RTL433PRO-DISTRIBUTION/releases/download/v1.2/RTL433PRO-1.2-USER-MANUAL-ES.pdf)
+
+### Installer
+[Download RTL433 PRO v1.2 Installer](https://github.com/imqubit/RTL433PRO-DISTRIBUTION/releases/download/v1.2/RTL433PRO-1.2-DISTRIBUTION.tar.gz)
+
+### All Releases
+[View all RTL433 PRO releases](https://github.com/imqubit/RTL433PRO-DISTRIBUTION/releases)
+
 ## Project independence
 
 RTL433 PRO is an independent, community-developed project. It is not affiliated with, endorsed by, or officially supported by Hak5 or the developers of rtl_433.
