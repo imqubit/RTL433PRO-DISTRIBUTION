@@ -58,3 +58,96 @@ Hak5 pineapple-modules: https://github.com/hak5/pineapple-modules
 ## Distribution
 
 This repository provides installation packages and release information only. The RTL433 PRO source code is maintained separately and is not published here.
+
+# RTL433 PRO v1.2
+## Independent RF Interface for rtl_433 on WiFi Pineapple Mark VII
+
+### Español
+
+**RTL433 PRO** es un proyecto independiente que proporciona una interfaz gráfica para facilitar la configuración, utilización y supervisión de `rtl_433` en WiFi Pineapple Mark VII.
+
+Su objetivo es hacer más accesible el uso del receptor RF desde la interfaz del Pineapple, permitiendo gestionar sus principales parámetros y consultar los mensajes recibidos.
+
+#### Características principales
+
+- Configuración de la frecuencia de recepción.
+- Selección y configuración del dispositivo SDR.
+- Control de ganancia y parámetros de recepción.
+- Opciones de demodulación.
+- Inicio y detención de la captura.
+- Visualización de los mensajes RF recibidos.
+- Historial de mensajes.
+- Persistencia de la configuración y del historial.
+
+#### Requisitos
+
+- WiFi Pineapple Mark VII.
+- `rtl_433` instalado y operativo en el dispositivo.
+- Hardware SDR compatible.
+
+RTL433 PRO no incluye ni instala `rtl_433` ni los controladores del dispositivo SDR. Utiliza la instalación existente en el Pineapple.
+
+#### Descarga e instalación
+
+1. Descarga el paquete de distribución desde la sección Releases.
+2. Accede a **Modules → Sideload Module** en WiFi Pineapple Mark VII.
+3. Selecciona el paquete descargado e instala el módulo.
+4. Abre RTL433 PRO desde el menú Modules.
+
+**Descargas:**
+
+- [Descargar RTL433 PRO v1.2 (instalador)](https://github.com/imqubit/RTL433PRO-DISTRIBUTION/releases/download/v1.2/RTL433PRO-1.2-DISTRIBUTION.tar.gz)
+- [Manual de usuario v1.2 (PDF)](https://github.com/imqubit/RTL433PRO-DISTRIBUTION/releases/download/v1.2/RTL433PRO-1.2-USER-MANUAL-ES.pdf)
+- [Todas las versiones](https://github.com/imqubit/RTL433PRO-DISTRIBUTION/releases)
+
+---
+
+### English
+
+**RTL433 PRO** is an independent project providing a graphical interface to make `rtl_433` easier to configure, operate and monitor on the WiFi Pineapple Mark VII.
+
+Its purpose is to simplify access to RF receiver functionality through the Pineapple interface, allowing users to manage key settings and inspect received messages.
+
+#### Main Features
+
+- Reception frequency configuration.
+- SDR device selection and configuration.
+- Gain and receiver parameter controls.
+- Demodulation options.
+- Capture start and stop controls.
+- Live display of received RF messages.
+- Message history.
+- Persistent configuration and history.
+
+#### Requirements
+
+- WiFi Pineapple Mark VII.
+- `rtl_433` already installed and working on the device.
+- Compatible SDR hardware.
+
+RTL433 PRO does not include or install `rtl_433` or SDR device drivers. It uses the existing installation on the Pineapple.
+
+#### Download and Installation
+
+1. Download the distribution package from the Releases section.
+2. Open **Modules → Sideload Module** on your WiFi Pineapple Mark VII.
+3. Select the downloaded package and install the module.
+4. Open RTL433 PRO from the Modules menu.
+
+**Downloads:**
+
+- [Download RTL433 PRO v1.2 Installer](https://github.com/imqubit/RTL433PRO-DISTRIBUTION/releases/download/v1.2/RTL433PRO-1.2-DISTRIBUTION.tar.gz)
+- [User Manual v1.2 (Spanish PDF)](https://github.com/imqubit/RTL433PRO-DISTRIBUTION/releases/download/v1.2/RTL433PRO-1.2-USER-MANUAL-ES.pdf)
+- [All Releases](https://github.com/imqubit/RTL433PRO-DISTRIBUTION/releases)
+
+---
+
+### Project Independence / Independencia del proyecto
+
+RTL433 PRO is an independent, community-developed project. It is not affiliated with, endorsed by, or officially supported by Hak5 or the developers of `rtl_433`.
+
+RTL433 PRO es un proyecto independiente desarrollado por la comunidad. No está afiliado, respaldado ni cuenta con el apoyo oficial de Hak5 ni de los desarrolladores de `rtl_433`.
+
+All third-party names, trademarks and copyrights belong to their respective owners.
+
+Todas las marcas, nombres y derechos de terceros pertenecen a sus respectivos titulares.
