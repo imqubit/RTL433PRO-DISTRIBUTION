@@ -1,6 +1,14 @@
 # RTL433 PRO — Distribution
 
 **Independent RF Interface for rtl_433 on WiFi Pineapple Mark VII**
+## 🎬 Video de presentación
+
+Conoce RTL433 PRO, su interfaz, configuración, recepción de señales RF y consulta del historial en WiFi Pineapple Mark VII.
+
+▶️ **Ver presentación en YouTube:**
+
+https://youtu.be/0QjMR0r2h_E
+[![RTL433 PRO v1.2 — Video de presentación](https://img.youtube.com/vi/0QjMR0r2h_E/maxresdefault.jpg)](https://youtu.be/0QjMR0r2h_E)
 
 RTL433 PRO is an independent project providing a graphical interface and integration to make it easier to use the existing `rtl_433` installation on the WiFi Pineapple Mark VII.
 
